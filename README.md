@@ -1,94 +1,47 @@
-# Java Fundamentals for OOP: A Showcase
+# Java OOP Concepts Showcase 🚀
 
-This repository contains a collection of Java programs created for my Object-Oriented Programming (OOP) course. Each program demonstrates a fundamental concept of the Java language, from basic data types and operators to core OOP principles like Inheritance and Polymorphism.
-
-## Projects Included
-
-1.  [**Data Types (`AllDataTypes.java`)**](#1-java-data-types-showcase-alldatatypesjava) - A demonstration of all primitive and reference data types in Java.
-2.  [**Operators (`AllOperations.java`)**](#2-java-operator-showcase-alloperationsjava) - A showcase of arithmetic, unary, relational, logical, and other operators.
-3.  [**Control Flow (`ControlStatements.java`)**](#3-java-control-flow-statements-controlstatementsjava) - An exploration of decision-making, looping, and branching statements.
-4.  [**I/O (`IOTypes.java`)**](#4-java-io-demonstrations-iotypesjava) - A comparison of reading console input using the `Scanner` and `BufferedReader` classes.
-5.  [**Modifiers (`ModifiersDemo.java`)**](#5-java-modifiers-showcase-modifiersdemojava) - A practical example of `public`, `protected`, `private`, `static`, and `abstract` modifiers.
-6.  [**Inheritance and Polymorphism (`InheritanceAndPolymorphism.java`)**](#6-inheritance-and-polymorphism-inheritanceandpolymorphismjava) - A demonstration of Inheritance types and Polymorphism (Method Overloading and Overriding).
+Welcome to the **Java OOP Concepts Showcase!**  
+This repository is a curated collection of simple, runnable Java programs designed to demonstrate the **fundamental principles of the Java language** and **Object-Oriented Programming (OOP)**.  
+It serves as a practical guide for students and new developers.
 
 ---
 
-## How to Compile and Run Any Program
+## 📘 Table of Contents
 
-All programs are self-contained and can be compiled and run from the command line.
+### Part 1: Core Language Features
+1. [Data Types](#1-data-types) — `AllDataTypes.java`  
+2. [Operators](#2-operators) — `AllOperations.java`  
+3. [Control Flow](#3-control-flow) — `ControlStatements.java`  
+4. [Console I/O](#4-console-io) — `IOTypes.java`
 
-1.  **Navigate to the source directory.**
-2.  **Compile the Java file:**
-    ```sh
-    javac FileName.java
-    ```
-    *(Replace `FileName.java` with the specific file you want to compile, e.g., `AllDataTypes.java`)*
-3.  **Run the application:**
-    ```sh
-    java FileName
-    ```
-    *(Replace `FileName` with the class name, e.g., `AllDataTypes`)*
-
----
-
-## 1. Java Data Types Showcase (`AllDataTypes.java`)
-
-*(...Content from your previous "Java Data Types Showcase" here...)*
+### Part 2: Object-Oriented Programming Principles
+5. [Access Modifiers](#5-access-modifiers) — `ModifiersDemo.java`  
+6. [Inheritance](#6-inheritance)
+   - Single Inheritance — `SingleInheritanceDemo.java`
+   - Multilevel Inheritance — `MultilevelInheritanceDemo.java`
+   - Hierarchical Inheritance — `HierarchicalInheritanceDemo.java`
+7. [Polymorphism](#7-polymorphism)
+   - Method Overloading — `MethodOverloadingDemo.java`
+   - Method Overriding — `MethodOverridingDemo.java`
+8. [Constructor Overloading](#8-constructor-overloading) — `ConstructorOverloadingDemo.java`
 
 ---
 
-## 2. Java Operator Showcase (`AllOperations.java`)
+## 🧠 General Usage
 
-*(...Content from your previous "Java Operator Showcase" here...)*
+Each program is a **self-contained file**.  
+To compile and run any demonstration:
 
----
+```bash
+# Step 1: Navigate to the directory
+cd path/to/your/java/files
 
-## 3. Java Control Flow Statements (`ControlStatements.java`)
+# Step 2: Compile the file
+javac FileName.java
+# Example:
+javac SingleInheritanceDemo.java
 
-*(...Content from your previous "Java Control Flow Statements" here...)*
-
----
-
-## 4. Java I/O Demonstrations (`IOTypes.java`)
-
-*(...Content from your previous "Java I/O Demonstrations" here...)*
-
----
-
-## 5. Java Modifiers Showcase (`ModifiersDemo.java`)
-
-*(...Content from your previous "Java Modifiers Showcase" here...)*
-
----
-
-## 6. Inheritance and Polymorphism (`InheritanceAndPolymorphism.java`)
-
-This single file demonstrates several core Object-Oriented Programming principles, including various types of inheritance and polymorphism.
-
-### Concepts Demonstrated
-
-#### Inheritance
-Inheritance is a mechanism where a new class (subclass) derives properties and behaviors (fields and methods) from an existing class (superclass).
-
-* **Single Inheritance**: A class inherits from only one superclass.
-    * *Example*: `class Dog extends Animal`
-
-* **Multilevel Inheritance**: A class inherits from a subclass, creating a chain of inheritance.
-    * *Example*: `class Puppy extends Dog`, where `Dog` already extends `Animal`. (`Animal` -> `Dog` -> `Puppy`)
-
-* **Hierarchical Inheritance**: Multiple subclasses inherit from a single superclass.
-    * *Example*: Both `class Dog extends Animal` and `class Cat extends Animal`.
-
-
-
-#### Polymorphism
-Polymorphism ("many forms") allows us to perform a single action in different ways. It is categorized into compile-time and runtime polymorphism.
-
-* **Method Overloading (Compile-time Polymorphism)**: Occurs when a class has multiple methods with the same name but different parameters (e.g., different number of arguments or different types of arguments). The correct method is chosen at compile time.
-    * *Example*: The `Calculator` class has three `add` methods.
-
-* **Method Overriding (Runtime Polymorphism)**: Occurs when a subclass provides a specific implementation for a method that is already defined in its superclass. The method to be executed is decided at runtime based on the object type.
-    * *Example*: The `Dog` class provides its own `makeSound()` method, overriding the one in the `Animal` class.
-
-* **Constructor Overloading**: A form of overloading applied to constructors. A class can have multiple constructors, each with a different parameter list. This provides different ways to initialize an object.
-    * *Example*: The `Box` class has three different constructors to create a box object.
+# Step 3: Run the compiled class
+java ClassName
+# Example:
+java SingleInheritanceDemo
